@@ -1,7 +1,6 @@
-## Hi there 👋
-# Hi, I'm Akanksha Ravindra Thakare 👋
+# Hi there, I'm Akanksha Ravindra Thakare 👋
 
-### Full Stack Developer |  Software Engineer
+### 💻 Full Stack Developer | Software Engineer
 
 I'm a passionate **Full Stack Developer** interested in building scalable web applications, interactive user interfaces, and practical software solutions.
 
@@ -21,46 +20,56 @@ I work across frontend development, backend engineering, database management, an
 
 ## 🔗 Connect With Me
 
-- 🌐 **Portfolio:** [https://akankshathakare.in](https://akankshathakare.in)
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/akanksha-thakare-2a96332b](https://www.linkedin.com/in/akanksha-thakare-2a96332b)
-- 🐙 **GitHub:** [https://github.com/akankshathakare2004](https://github.com/akankshathakare2004)
-- 💻 **LeetCode:** [https://leetcode.com/u/Akanshathakare/](https://leetcode.com/u/Akanshathakare/)
+<p align="left">
+  <a href="https://akankshathakare.in" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/akanksha-thakare-2a96332b" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/akankshathakare2004" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/Akanshathakare/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,javascript,python,php,html,css](https://skillicons.dev/icons?i=java,javascript,python,php,html,css)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,javascript,python,php,html,css" />
+</p>
 
-### Frontend Development
+### 🎨 Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,react,vite,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,javascript,react,vite,bootstrap,tailwind)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,vite,bootstrap,tailwind" />
+</p>
 
-### Backend Development & Frameworks
+### ⚙️ Backend Development & Frameworks
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,php,spring,flask](https://skillicons.dev/icons?i=nodejs,express,php,spring,flask)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,spring,flask" />
+</p>
 
-### Databases
+### 🗄️ Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
 
-### Tools & Development Environment
+### 🔧 Tools & Development Environment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker" />
+</p>
 
-### Other Technical Skills
+### 🔐 Other Technical Skills
 
 - REST API Development and Integration
 - JWT Authentication
@@ -79,7 +88,7 @@ I work across frontend development, backend engineering, database management, an
 
 ## 🚀 Featured Projects
 
-### 1. Smart Notes Management System
+### 1. 📝 Smart Notes Management System
 
 A full-stack note management application developed to create, organize, manage, and securely access personal notes.
 
@@ -97,7 +106,9 @@ A full-stack note management application developed to create, organize, manage, 
 
 **Tech Stack:** React.js, Vite, Java, Spring Boot 3, Spring Security, MySQL, Spring Data JPA, JWT, Docker, Swagger, JUnit.
 
-### 2. BloomWatch – NASA Space Apps Challenge 2025
+---
+
+### 2. 🌸 BloomWatch – NASA Space Apps Challenge 2025
 
 A data-driven application developed as part of NASA Space Apps Challenge 2025 to explore flowering phenology using environmental and Earth observation data.
 
@@ -113,7 +124,9 @@ A data-driven application developed as part of NASA Space Apps Challenge 2025 to
 
 **Tech Stack:** Python, Flask, Pandas, Matplotlib, Machine Learning.
 
-### 3. SimuDrone BuildLab – Virtual UAV Assembly Platform
+---
+
+### 3. 🚁 SimuDrone BuildLab – Virtual UAV Assembly Platform
 
 An interactive virtual drone assembly platform designed to help users understand and explore the process of building a UAV through 3D visualization.
 
@@ -128,7 +141,9 @@ An interactive virtual drone assembly platform designed to help users understand
 
 **Tech Stack:** Web Technologies, 3D Visualization, Interactive UI Development.
 
-### 4. Tiffin Elite – Online Tiffin & Mess Management System
+---
+
+### 4. 🍱 Tiffin Elite – Online Tiffin & Mess Management System
 
 A web-based application developed to help students discover and manage tiffin and mess services.
 
@@ -143,7 +158,9 @@ A web-based application developed to help students discover and manage tiffin an
 
 **Tech Stack:** HTML, CSS, JavaScript, PHP, MySQL, AJAX.
 
-### . 5 Employee & Leave Management System
+---
+
+### 5. 👨‍💼 Employee & Leave Management System
 
 A web-based employee management application designed to simplify employee records and leave management operations.
 
@@ -162,27 +179,38 @@ A web-based employee management application designed to simplify employee record
 
 ## 🏆 Achievements & Recognition
 
-- 🥇 Best Intern Award – Tiffin Elite / Netleaf Full Stack Web Development Internship.
-- 🌸 NASA Space Apps Challenge 2025 – BloomWatch Project Participation.
-- 🏅 Google Student Ambassador – Prompt-a-thon at SNJB.
-- 🤖 IBM SkillsBuild – AI Fundamentals Certification.
-- ☁️ Oracle – Generative AI Certification.
-- 🏆 MaTPO Aptitude Idol 2025.
-- 📄 SimuDrone BuildLab – Research Publication (IJIRT).
+- 🥇 **Best Intern Award** – Tiffin Elite / Netleaf Full Stack Web Development Internship.
+- 🌸 **NASA Space Apps Challenge 2025** – BloomWatch Project Participation.
+- 🏅 **Google Student Ambassador** – Prompt-a-thon at SNJB.
+- 🤖 **IBM SkillsBuild** – AI Fundamentals Certification.
+- ☁️ **Oracle** – Generative AI Certification.
+- 🏆 **MaTPO Aptitude Idol 2025**.
+- 📄 **SimuDrone BuildLab** – Research Publication (IJIRT).
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=akankshathakare2004&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=akankshathakare2004\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akankshathakare2004&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akankshathakare2004\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=akankshathakare2004&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akankshathakare2004&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=akankshathakare2004&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akankshathakare2004\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=akankshathakare2004&theme=tokyonight&hide_border=true" />
+</p>
+
+---
 
 ## 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=akankshathakare2004&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=akankshathakare2004\&theme=tokyo-night\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akankshathakare2004&theme=tokyo-night&hide_border=true" />
+</p>
 
 ---
 
@@ -209,21 +237,12 @@ My goal is to continuously improve my technical skills, write clean and maintain
 
 **Let's connect, collaborate, and build something meaningful!** 🚀
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my GitHub profile! ❤️\</b>
-\</p>
+<p align="center">
+  <b>Thanks for visiting my GitHub profile! ❤️</b>
+</p>
 
-<!--
-**akankshathakare2004/akankshathakare2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+</p>
