@@ -1,7 +1,7 @@
 ## Hi there 👋
 # Hi, I'm Akanksha Ravindra Thakare 👋
 
-### Full Stack Developer | MERN Stack Developer | Software Engineer
+### Full Stack Developer |  Software Engineer
 
 I'm a passionate **Full Stack Developer** interested in building scalable web applications, interactive user interfaces, and practical software solutions.
 
